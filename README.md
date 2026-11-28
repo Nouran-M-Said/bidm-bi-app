@@ -2,9 +2,12 @@
 
 Interactive OLAP-style BI dashboard (Streamlit + Plotly) for BIDM Section 5 – Assignment 3.
 
-🔗 **Live app:** _paste your Streamlit Cloud URL here_
-🖼️ **Screenshot:** _add `screenshot.png` and link it here_
+🔗 **Live app:** https://bidm-bi-app-tgoivipmlakawi3hsyk7ta.streamlit.app/
 
+🖼️ **Screenshot:** 
+![Trend and comparison](assets/image.png)
+![alt text](assets/image1.png)
+![alt text](assets/image2.png)
 ## Features
 - 4 sidebar filters (Branch, Category, Channel, Date range) = OLAP slice / dice, with empty-state handling
 - 5 KPI cards with period-over-period deltas and target variance
